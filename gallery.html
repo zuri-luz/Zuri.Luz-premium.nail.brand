@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Галерея ZURI LUZ</title>
+<meta name="description" content="Фото и видео продукции ZURI LUZ.">
+<meta property="og:title" content="Галерея ZURI LUZ">
+<meta property="og:image" content="assets/img/sand.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="assets/fonts/roboto-thin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="gallery" data-title="gal.title">
+<main>
+  <section class="page-head" style="padding-bottom:24px">
+    <div class="wrap"><h1 class="display" data-i18n="gal.h"></h1></div>
+  </section>
+  <section class="sec" style="padding-top:16px">
+    <div class="wrap">
+      <div class="gfilter" role="group" aria-label="Filter">
+        <button class="chip" type="button" data-f="all" aria-pressed="true" data-i18n="gal.all"></button>
+        <button class="chip" type="button" data-f="photo" aria-pressed="false" data-i18n="gal.photo"></button>
+        <button class="chip" type="button" data-f="video" aria-pressed="false" data-i18n="gal.video"></button>
+      </div>
+      <div class="masonry" id="gal"></div>
+    </div>
+  </section>
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Gallery">
+    <div class="lb__stage" id="lbStage"></div>
+    <button class="lb__close" type="button" id="lbClose" data-i18n-aria="gal.close">×</button>
+    <button class="lb__prev" type="button" id="lbPrev" data-i18n-aria="gal.prev">‹</button>
+    <button class="lb__next" type="button" id="lbNext" data-i18n-aria="gal.next">›</button>
+    <div class="lb__count" id="lbCount"></div>
+  </div>
+</main>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Палитра оттенков ZURI LUZ</title>
+<meta name="description" content="127 оттенков ZURI LUZ: Gel Polish, HEMA Free, BIAB, AcryGel и Solidity Gel.">
+<meta property="og:title" content="Палитра оттенков ZURI LUZ">
+<meta property="og:image" content="assets/img/sand.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="assets/fonts/roboto-thin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="colors" data-title="col.title">
+<main>
+  <section class="page-head" style="padding-bottom:32px">
+    <div class="wrap">
+      <h1 class="display" data-i18n="col.h"></h1>
+      <p class="lede" style="max-width:52ch" data-i18n="col.p"></p>
+    </div>
+  </section>
+
+  <div class="palbar">
+    <div class="wrap palbar__in">
+      <div class="chips" id="linechips" role="group" aria-label="Lines"></div>
+      <label class="search"><span class="sr" data-i18n="col.search"></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input type="search" id="q" data-i18n-ph="col.search" autocomplete="off">
+      </label>
+      <button class="chip selbtn" type="button" id="openSel" aria-controls="drawer"><span data-i18n="col.sel"></span><span class="count" id="selCount">0</span></button>
+    </div>
+  </div>
+
+  <section class="sec" style="padding-top:8px">
+    <div class="wrap" id="lines"></div>
+    <div class="wrap"><p class="muted" style="margin-top:56px;font-size:.9rem" data-i18n="col.note"></p></div>
+  </section>
+
+  <section class="sec sec--porcelain">
+    <div class="wrap split">
+      <div class="split__media"><div class="nail"><img src="assets/img/palette-card.jpg" alt="ZURI LUZ palette card" loading="lazy" style="object-position:30% 50%"></div></div>
+      <div><img src="assets/img/swatch-hand.jpg" alt="030 Yellow Mist, 031 Kiwi, 032 Mint Finesse, 033 Seafoam Serenity, 034 Azure Breeze" loading="lazy" style="border-radius:4px;max-width:460px;width:100%"></div>
+    </div>
+  </section>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <div class="modal__box">
+      <button class="modal__close" type="button" data-close data-i18n-aria="gal.close">×</button>
+      <div class="modal__swatch" id="mSw"><div class="big"></div></div>
+      <div class="modal__body">
+        <div class="cd" id="mCode"></div>
+        <h2 id="mName"></h2>
+        <div class="ln" id="mLine"></div>
+        <div class="btns">
+          <button class="btn" type="button" id="mFav"></button>
+          <button class="btn btn--ghost" type="button" id="mCopy" data-i18n="col.copycode"></button>
+        </div>
+        <p class="note" data-i18n="col.note"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-labelledby="dTitle" aria-hidden="true">
+    <div class="drawer__hd"><h2 id="dTitle" data-i18n="col.sel"></h2><button class="modal__close" style="position:static" type="button" id="closeSel" data-i18n-aria="gal.close">×</button></div>
+    <ul class="drawer__list" id="selList"></ul>
+    <div class="drawer__ft">
+      <div class="row"><button class="btn btn--ghost" type="button" id="copyList" data-i18n="col.copy"></button><button class="btn btn--ghost" type="button" id="clearList" data-i18n="col.clear"></button></div>
+      <a class="btn" id="sendIg" target="_blank" rel="noopener" style="justify-content:center"></a>
+    </div>
+  </aside>
+</main>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/palette.js"></script>
+<script src="assets/js/colors.js"></script>
+</body>
+</html>
