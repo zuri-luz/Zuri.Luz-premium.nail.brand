@@ -7,8 +7,8 @@
   const nav = document.getElementById('sysnav'), list = document.getElementById('syslist');
 
   function media(p) {
-    if (p.video) return `<div class="nail"><video data-auto muted loop playsinline preload="none" poster="assets/video/${p.video}.jpg" src="assets/video/${p.video}.mp4"></video></div>`;
-    if (p.img) return `<div class="nail"><img src="assets/img/${p.img}.jpg" alt="${esc(p.name)}" loading="lazy"></div>`;
+    if (p.video) return `<div class="nail"><video data-auto muted loop playsinline preload="none" poster="${p.video}-poster.jpg" src="${p.video}.mp4"></video></div>`;
+    if (p.img) return `<div class="nail"><img src="${p.img}.jpg" alt="${esc(p.name)}" loading="lazy"></div>`;
     return `<div class="prod__ph" aria-hidden="true"><span class="logo logo--mark"></span></div>`;
   }
   function shades(p) {
@@ -40,7 +40,7 @@
           </div>
         </div>
         <div class="prod__media">${media(p)}${shades(p)}</div>
-        ${p.gallery ? `<div class="prod__gal">${p.gallery.map(g => `<button type="button" class="pg" data-src="assets/img/${g}.jpg"><img src="assets/img/${g}.jpg" alt="${esc(p.name)}" loading="lazy"></button>`).join('')}</div>` : ''}
+        ${p.gallery ? `<div class="prod__gal">${p.gallery.map(g => `<button type="button" class="pg" data-src="${g}.jpg"><img src="${g}.jpg" alt="${esc(p.name)}" loading="lazy"></button>`).join('')}</div>` : ''}
       </article>`;
     }).join('');
     applyRoutine();

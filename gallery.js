@@ -38,8 +38,8 @@
   const el = document.getElementById('gal');
   const play = '<span class="play" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z" fill="#24213a"/></svg></span>';
   el.innerHTML = G.map(([k, s, a, c], i) => `<button class="gi" type="button" data-i="${i}" data-kind="${k === 'img' ? 'photo' : 'video'}" data-cat="${c}" aria-label="${esc(a)}">
-    ${k === 'img' ? `<img src="assets/img/${s}.jpg" alt="${esc(a)}" loading="lazy">`
-      : `<video data-auto muted loop playsinline preload="none" poster="assets/video/${s}.jpg" src="assets/video/${s}.mp4"></video>${play}`}
+    ${k === 'img' ? `<img src="${s}.jpg" alt="${esc(a)}" loading="lazy">`
+      : `<video data-auto muted loop playsinline preload="none" poster="${s}-poster.jpg" src="${s}.mp4"></video>${play}`}
     <span class="gcap">${esc(a)}</span></button>`).join('');
   el.classList.add('rv-kids');
 
@@ -55,6 +55,6 @@
   el.addEventListener('click', e => {
     const g = e.target.closest('.gi'); if (!g) return;
     const v = visible();
-    ZL.lightbox(v.map(i => G[i][0] === 'img' ? { type: 'img', src: `assets/img/${G[i][1]}.jpg`, cap: G[i][2] } : { type: 'video', src: `assets/video/${G[i][1]}.mp4`, poster: `assets/video/${G[i][1]}.jpg`, cap: G[i][2] }), v.indexOf(+g.dataset.i));
+    ZL.lightbox(v.map(i => G[i][0] === 'img' ? { type: 'img', src: `${G[i][1]}.jpg`, cap: G[i][2] } : { type: 'video', src: `${G[i][1]}.mp4`, poster: `${G[i][1]}-poster.jpg`, cap: G[i][2] }), v.indexOf(+g.dataset.i));
   });
 })();

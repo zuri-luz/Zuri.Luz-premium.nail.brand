@@ -74,8 +74,8 @@
     const i = byKey[cur]; tab = t;
     const ph = $('mPhoto'), vd = $('mVideo'), sw = $('mSw');
     ph.hidden = t !== 'photo'; vd.hidden = t !== 'video'; sw.hidden = t !== 'color';
-    if (t === 'photo') { ph.src = 'assets/img/' + i.photo + '.jpg'; ph.alt = i.code + ' ' + i.name; }
-    if (t === 'video') { if (!vd.src.endsWith(i.video + '.mp4')) { vd.src = 'assets/video/' + i.video + '.mp4'; vd.poster = 'assets/video/' + i.video + '.jpg'; } vd.muted = true; vd.play().catch(() => {}); } else vd.pause();
+    if (t === 'photo') { ph.src = '' + i.photo + '.jpg'; ph.alt = i.code + ' ' + i.name; }
+    if (t === 'video') { if (!vd.src.endsWith(i.video + '.mp4')) { vd.src = '' + i.video + '.mp4'; vd.poster = '' + i.video + '-poster.jpg'; } vd.muted = true; vd.play().catch(() => {}); } else vd.pause();
     $$('#mTabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
   }
   function openModal(k) {

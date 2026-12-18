@@ -15,10 +15,10 @@ To use your own domain (for example `zuriluz.am`), enter it under Settings → P
 
 ## Editing content
 
-- Texts in both languages: `assets/js/i18n.js`
-- Products: `assets/js/products.js`
-- Shades (names, codes, colours): `assets/js/palette.js`
-- Instagram link: `window.ZL_IG` at the top of `assets/js/i18n.js`
-- Photos: `assets/img/`, videos: `assets/video/`
+- Texts in both languages: `i18n.js`
+- Products: `products.js`
+- Shades (names, codes, colours): `palette.js`
+- Instagram link: `window.ZL_IG` at the top of `i18n.js`
+- Photos: ``, videos: ``
 
 Opening a page with `?lang=en` shows the English version.
