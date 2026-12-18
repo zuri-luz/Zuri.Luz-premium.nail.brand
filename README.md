@@ -7,7 +7,7 @@ Pages: `index.html` (home), `about.html`, `system.html` (products and applicatio
 ## Publish on GitHub Pages
 
 1. Create a new repository on GitHub, for example `zuriluz`.
-2. Upload every file and folder from this archive to the root of the repository (Add file → Upload files, drag the contents in, Commit).
+2. Upload every file and folder from this archive to the root of the repository (Add file → Upload files, drag the contents in, Commit). GitHub accepts up to 100 files per upload, so upload `assets/video` in a second commit if needed.
 3. Open Settings → Pages. Under "Build and deployment" choose Source: **Deploy from a branch**, Branch: **main**, folder **/ (root)**, then Save.
 4. After a minute the site is live at `https://<your-username>.github.io/zuriluz/`.
 
